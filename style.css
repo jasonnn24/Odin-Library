@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#library-logo {
+    width: 100px;
+}
+
+/* MAIN HEADER */
+.main-header {
+
+}
+
+/* MAIN CONTENT */
+.main-content {
+
+}
+
+/* FORM */
+.newBook {
+
+}
